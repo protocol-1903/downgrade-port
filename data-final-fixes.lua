@@ -8,7 +8,7 @@
 for type in pairs(defines.prototypes.item) do
   for _, item in pairs(data.raw[type] or {}) do
     ---@cast item data.ItemPrototype
-    local icons = item.icons and table.deepcopy(item.icons) or {{icon = item.icon, icon_size = item.icon_size}}
+    local icons = item.icons and table.deepcopy(item.icons) or {{icon = item.icon, icon_size = item.icon_size}} --[[@as data.IconData[] ]]
     icons[#icons+1] = {
       icon = "__downgrade-port__/graphics/icons/porting.png",
       icon_size = 40,
@@ -36,7 +36,7 @@ for type in pairs(defines.prototypes.item) do
       ingredients = {{type = "item", name = item.name, amount = 1}},
       results = {{type = "item", name = item.name, amount = 1, quality_change = -1}},
       subgroup = "downgrade-porting",
-      -- hidden_in_factoriopedia = true,
+      hidden_in_factoriopedia = settings.startup["downgrade-port-hide-in-factoriopedia"].value,
       hide_from_player_crafting = true,
       hide_from_signal_gui = true,
       auto_recycle = false,

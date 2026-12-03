@@ -1,7 +1,9 @@
 ---------------------------------------------------------------------------------------------------
 Version: 1.0.3
-Date: ????
+Date: 2026-12-03
   Changes:
+    - Added mod option to hide recipes in factoriopedia. Resolves https://github.com/protocol-1903/bugreports/issues/295
+  Bugfixes:
     - Fixed a crash when trying to index nonexistant tile prototypes. Resolves https://github.com/protocol-1903/bugreports/issues/294
 ---------------------------------------------------------------------------------------------------
 Version: 1.0.2
